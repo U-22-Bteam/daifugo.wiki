@@ -1,4 +1,4 @@
-Welcome to the U-22_withB-beta- wiki!
+# Welcome to the U-22_withB-beta- wiki!
 
 2017年U-22プログラミングコンテスト用リポジトリのWikiです。
 <br>
